@@ -1,6 +1,6 @@
 # Hi, I'm Yash 👋
 
-**Content strategist and marketing lead at a social and content agency. I use AI every day to plan, make and ship marketing.**
+**Marketing lead at a b2b digital growth agency. I use AI every day to plan, make and ship marketing.**
 
 I manage content strategy, production and delivery for B2B and D2C brands across construction chemicals, wealth management, skincare, fashion and industrial tech. My edge is turning AI into **repeatable marketing systems** that a whole team can run, rather than one-off prompts.
 
